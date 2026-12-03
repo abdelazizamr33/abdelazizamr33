@@ -4,7 +4,7 @@
 
 ## 📌 About Me
 - I'm Abdelaziz Amr a Computer Science graduate
-- A Backend Developer with C# & ASP.NET
+- A Backend Developer with (C# ,ASP.NET) & (JAVA ,Spring boot)
 - A Software Engineer intern @RAYA Information Technology
 - An Ex-Backend .NET Intern @Stock Squares
 - A Backend Vice head & Instructor @Microsoft Student Partner Ain Shams University
