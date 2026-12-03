@@ -3,10 +3,11 @@
 
 
 ## 📌 About Me
-- I'm Abdelaziz Amr a CS Student Graduating in 2026
+- I'm Abdelaziz Amr a Computer Science graduate
 - A Backend Developer with C# & ASP.NET
-- A Backend .NET Intern @Stock Squares
-- A Backend Instructor @Microsoft Student Partner Ain Shams University
+- A Software Engineer intern @RAYA Information Technology
+- An Ex-Backend .NET Intern @Stock Squares
+- A Backend Vice head & Instructor @Microsoft Student Partner Ain Shams University
 - Take a look at my profile & My Courses on My Youtube Channel
 
 ## 🔗 Connect with Me
