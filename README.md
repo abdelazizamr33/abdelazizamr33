@@ -60,9 +60,16 @@ I'm a Computer Science graduate who builds backend systems with **C# / ASP.NET**
  
 ### 📊 GitHub Stats
  
-<p align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=abdelazizamr33&show_icons=true&theme=github_dark&hide_border=true&border_radius=10&cache_seconds=7200" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abdelazizamr33&langs_count=8&hide=html,css&layout=compact&theme=github_dark&hide_border=true&border_radius=10" alt="Top Languages"/>
+<table align="center">
+  <tr>
+    <td width="50%" valign="middle">
+      <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=abdelazizamr33&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&icon_color=a371f7&hide_border=true&border_radius=10&cache_seconds=7200" alt="GitHub Stats"/>
+    </td>
+    <td width="50%" valign="middle">
+      <img width="100%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abdelazizamr33&langs_count=12&hide=html,css,typescript&layout=compact&bg_color=0d1117&title_color=a371f7&text_color=c9d1d9&hide_border=true&border_radius=10" alt="Top Languages"/>
+    </td>
+  </tr>
+</table>
 </p>
  
 ---
